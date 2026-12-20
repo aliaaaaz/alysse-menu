@@ -48,6 +48,16 @@ const translations = {
         smoothiesTitle: "Smoothies",
         detoxTitle: "Detox",
         milkshakesTitle: "Milkshakes Orangeshakes",
+        searchPlaceholder: "Rechercher un plat ou une boisson…",
+        clearSearch: "Effacer la recherche",
+        noResults: "Aucun résultat. Essayez un autre mot.",
+        currency: "dh",
+        breakfastNote: "Toutes nos formules sont servies avec une boisson chaude classique au choix, jus d'orange",
+        brunchNote: "Toutes nos brunchs sont servie avec une boisson chaud classique au choix, jus de fruit. jusqu'à 16h",
+        macaronsNote: "Découvrez notre sélection de macarons - 8dh / Pièce",
+        iceCreamNote: "Sélection de glaces à Votre choix - 18 dh / boule",
+        wonderlandNote: "Alysse Tree - Formules Pâtisserie",
+        tableAlysseNote: "Composition",
         thanksTitle: "REMERCIEMENT"
     },
     en: {
@@ -99,6 +109,16 @@ const translations = {
         smoothiesTitle: "Smoothies",
         detoxTitle: "Detox",
         milkshakesTitle: "Milkshakes Orangeshakes",
+        searchPlaceholder: "Search for a dish or a drink…",
+        clearSearch: "Clear search",
+        noResults: "No results. Try another word.",
+        currency: "dh",
+        breakfastNote: "All our breakfast sets come with a classic hot drink of your choice and orange juice",
+        brunchNote: "All our brunches come with a classic hot drink of your choice and fruit juice. Served until 4 pm",
+        macaronsNote: "Discover our selection of macarons - 8 dh each",
+        iceCreamNote: "Ice cream flavours of your choice - 18 dh per scoop",
+        wonderlandNote: "Alysse Tree - Pastry sets",
+        tableAlysseNote: "Composition",
         thanksTitle: "ACKNOWLEDGEMENTS"
     },
     ar: {
@@ -150,6 +170,16 @@ const translations = {
         smoothiesTitle: "السموثيز",
         detoxTitle: "مشروبات الديتوكس",
         milkshakesTitle: "الميلك شيك والأورنج شيك",
+        searchPlaceholder: "ابحثوا عن طبق أو مشروب…",
+        clearSearch: "مسح البحث",
+        noResults: "لا توجد نتائج. جرّبوا كلمة أخرى.",
+        currency: "درهم",
+        breakfastNote: "تُقدَّم جميع عروض الفطور مع مشروب ساخن كلاسيكي من اختياركم وعصير برتقال",
+        brunchNote: "تُقدَّم جميع وجبات البرانش مع مشروب ساخن كلاسيكي من اختياركم وعصير فواكه، حتى الساعة 4 مساءً",
+        macaronsNote: "اكتشفوا تشكيلة الماكرون لدينا - 8 دراهم للقطعة",
+        iceCreamNote: "نكهات مثلجات من اختياركم - 18 درهمًا للكرة",
+        wonderlandNote: "شجرة أليس - عروض الحلويات",
+        tableAlysseNote: "المكوّنات",
         thanksTitle: "شكر وتقدير"
     },
     it: {
@@ -201,6 +231,16 @@ const translations = {
         smoothiesTitle: "Smoothie",
         detoxTitle: "Bevande detox",
         milkshakesTitle: "Milkshake e orange shake",
+        searchPlaceholder: "Cerca un piatto o una bevanda…",
+        clearSearch: "Cancella la ricerca",
+        noResults: "Nessun risultato. Prova un'altra parola.",
+        currency: "dh",
+        breakfastNote: "Tutte le nostre colazioni sono servite con una bevanda calda classica a scelta e succo d'arancia",
+        brunchNote: "Tutti i nostri brunch sono serviti con una bevanda calda classica a scelta e succo di frutta. Fino alle 16",
+        macaronsNote: "Scoprite la nostra selezione di macaron - 8 dh al pezzo",
+        iceCreamNote: "Gelati ai gusti a scelta - 18 dh a pallina",
+        wonderlandNote: "Alysse Tree - Formule di pasticceria",
+        tableAlysseNote: "Composizione",
         thanksTitle: "RINGRAZIAMENTI"
     },
     de: {
@@ -252,6 +292,16 @@ const translations = {
         smoothiesTitle: "Smoothies",
         detoxTitle: "Detox-Getränke",
         milkshakesTitle: "Milchshakes und Orangen-Shakes",
+        searchPlaceholder: "Gericht oder Getränk suchen…",
+        clearSearch: "Suche löschen",
+        noResults: "Keine Ergebnisse. Versuchen Sie ein anderes Wort.",
+        currency: "dh",
+        breakfastNote: "Alle Frühstücksangebote werden mit einem klassischen Heißgetränk nach Wahl und Orangensaft serviert",
+        brunchNote: "Alle Brunches werden mit einem klassischen Heißgetränk nach Wahl und Fruchtsaft serviert. Bis 16 Uhr",
+        macaronsNote: "Entdecken Sie unsere Macaron-Auswahl - 8 dh pro Stück",
+        iceCreamNote: "Eissorten nach Wahl - 18 dh pro Kugel",
+        wonderlandNote: "Alysse Tree - Konditorei-Angebote",
+        tableAlysseNote: "Zusammensetzung",
         thanksTitle: "DANKSAGUNG"
     }
 };
@@ -341,6 +391,11 @@ function changeLanguage(lang, buttonElement) {
                 element.textContent = translated;
             }
         }
+    });
+
+    document.querySelectorAll('[data-translate-placeholder]').forEach(element => {
+        const placeholder = translations[selected]?.[element.dataset.translatePlaceholder];
+        if (placeholder) element.placeholder = placeholder;
     });
 
     document.querySelectorAll('[data-translate-label]').forEach(element => {
