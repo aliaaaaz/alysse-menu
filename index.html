@@ -9,22 +9,30 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="language-switcher" data-translate-label="languageSwitcherLabel">
-    <button onclick="changeLanguage('fr', this)" class="lang-btn active">Français</button>
-    <button onclick="changeLanguage('en', this)" class="lang-btn">English</button>
-    <button onclick="changeLanguage('ar', this)" class="lang-btn">العربية</button>
-    <button onclick="changeLanguage('it', this)" class="lang-btn">Italiano</button>
-    <button onclick="changeLanguage('de', this)" class="lang-btn">Deutsch</button>
-</div>
-    <!-- صفحة الغلاف الترحيبية -->
-    <div class="cover-page">
+    <!-- صفحة الاستقبال: القوس والزهرة واختيار اللغة -->
+    <header class="welcome" id="welcome">
         <div class="cover-border">
             <img class="cover-art" src="assets/cover-art.jpg" alt="">
             <h1 class="sr-only">ALYSSE — Salon de thé</h1>
         </div>
-    </div>
+        <div class="welcome-text">
+            <p class="welcome-kicker" data-translate="welcomeKicker">Bienvenue chez Alysse</p>
+            <p class="welcome-line" data-translate="welcomeLine">Un salon de thé hors du temps, où chaque heure est un enchantement.</p>
+        </div>
+        <div class="language-switcher" role="group" data-translate-label="languageSwitcherLabel" aria-label="Choisir la langue">
+            <button onclick="changeLanguage('fr', this)" class="lang-btn active" lang="fr">Français</button>
+            <button onclick="changeLanguage('en', this)" class="lang-btn" lang="en">English</button>
+            <button onclick="changeLanguage('ar', this)" class="lang-btn" lang="ar">العربية</button>
+            <button onclick="changeLanguage('it', this)" class="lang-btn" lang="it">Italiano</button>
+            <button onclick="changeLanguage('de', this)" class="lang-btn" lang="de">Deutsch</button>
+        </div>
+        <div class="welcome-actions">
+            <a class="welcome-cta" href="#menu" data-translate="welcomeCta">Découvrir la carte</a>
+            <a class="welcome-link" href="#story" data-translate="welcomeStory">Notre histoire</a>
+        </div>
+    </header>
     <!-- صفحة القصة -->
-    <section class="story-page">
+    <section class="story-page" id="story">
         <div class="story-frame">
             <div class="story-arch">
                 <h2 class="story-title" data-translate="storyTitle">L'HISTOIRE<br><span>D'ALYSSE</span></h2>
@@ -46,9 +54,9 @@
     </section>
 
     <!-- Menu Tools: Search + Category Navigation -->
-    <div class="menu-tools">
+    <div class="menu-tools" id="menu">
       <label class="search">
-        <span class="search__icon" aria-hidden="true">⌕</span>
+        <svg class="search__icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/></svg>
         <span class="sr-only" data-translate="searchPlaceholder">Rechercher un produit</span>
         <input id="search" type="search" placeholder="Rechercher un plat ou une boisson…" data-translate-placeholder="searchPlaceholder" autocomplete="off">
         <button id="clear-search" type="button" aria-label="Effacer la recherche" data-translate-label="clearSearch" hidden>×</button>
@@ -57,7 +65,15 @@
 
     <!-- Menu Sections (populated by app.js from menu-data.js) -->
     <div id="menu-sections" class="menu-sections" aria-live="polite"></div>
-    <p id="no-results" class="no-results" data-translate="noResults" hidden>Aucun résultat. Essayez un autre mot.</p>
+    <div id="no-results" class="no-results" hidden>
+        <span class="empty-art" aria-hidden="true"></span>
+        <p data-translate="noResults">Aucun résultat. Essayez un autre mot.</p>
+    </div>
+
+    <!-- بطاقة الطبق (تُملأ من app.js) -->
+    <dialog id="dish-sheet" class="dish-sheet" aria-labelledby="sheet-title">
+        <div class="sheet-body"></div>
+    </dialog>
 
 <!-- صفحة الشكر والخاتمة Remerciement -->
     <section class="story-page" style="text-align: center; padding: 40px 20px;">

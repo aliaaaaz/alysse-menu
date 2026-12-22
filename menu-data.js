@@ -665,46 +665,55 @@ window.ALysseMenu = [
     "categoryId": "wonderland",
     "items": [
       {
-        "name": "3 Pièces",
+        "name": "Alysse Tree",
         "nameKey": null,
         "description": "",
         "descKey": null,
-        "price": 25
-      },
-      {
-        "name": "6 Pièces",
-        "nameKey": null,
-        "description": "",
-        "descKey": null,
-        "price": 48
-      },
-      {
-        "name": "9 Pièces",
-        "nameKey": null,
-        "description": "",
-        "descKey": null,
-        "price": 79
-      },
-      {
-        "name": "Plaisir Marocain",
-        "nameKey": "catalog.wonderland.name.001",
-        "description": "Sélection de pâtisseries marocaines. \"Pâtisserie marocaine du jour\"",
-        "descKey": "catalog.wonderland.description.001",
-        "price": null
-      },
-      {
-        "name": "Plaisir Sucré",
-        "nameKey": "catalog.wonderland.name.002",
-        "description": "Sélection de pâtisseries françaises : \"macaron, petit gâteau, choux, tartelette\"",
-        "descKey": "catalog.wonderland.description.002",
-        "price": null
-      },
-      {
-        "name": "Plaisir d'Alysse",
-        "nameKey": "catalog.wonderland.name.003",
-        "description": "Mélange de pâtisseries marocaines & françaises.",
-        "descKey": "catalog.wonderland.description.003",
-        "price": null
+        "price": null,
+        "options": [
+          {
+            "id": "size",
+            "labelKey": "chooseFormula",
+            "choices": [
+              {
+                "name": "3 Pièces",
+                "price": 25
+              },
+              {
+                "name": "6 Pièces",
+                "price": 48
+              },
+              {
+                "name": "9 Pièces",
+                "price": 79
+              }
+            ]
+          },
+          {
+            "id": "universe",
+            "labelKey": "chooseUniverse",
+            "choices": [
+              {
+                "name": "Plaisir Marocain",
+                "nameKey": "catalog.wonderland.name.001",
+                "description": "Sélection de pâtisseries marocaines. \"Pâtisserie marocaine du jour\"",
+                "descKey": "catalog.wonderland.description.001"
+              },
+              {
+                "name": "Plaisir Sucré",
+                "nameKey": "catalog.wonderland.name.002",
+                "description": "Sélection de pâtisseries françaises : \"macaron, petit gâteau, choux, tartelette\"",
+                "descKey": "catalog.wonderland.description.002"
+              },
+              {
+                "name": "Plaisir d'Alysse",
+                "nameKey": "catalog.wonderland.name.003",
+                "description": "Mélange de pâtisseries marocaines & françaises.",
+                "descKey": "catalog.wonderland.description.003"
+              }
+            ]
+          }
+        ]
       }
     ],
     "note": "Alysse Tree - Formules Pâtisserie"
@@ -774,32 +783,34 @@ window.ALysseMenu = [
     "categoryId": "tableAlysse",
     "items": [
       {
-        "name": "",
+        "name": "La table d'Alysse",
         "nameKey": null,
         "description": "• Boisson chaud aux choix • \r\n                    • Croque maison • \r\n                    • 2 mignardise • \r\n                    • un Choux • \r\n                    • un macaron",
         "descKey": "catalog.tableAlysse.description.001",
-        "price": null
-      },
-      {
-        "name": "SOLO",
-        "nameKey": null,
-        "description": "composition x1",
-        "descKey": null,
-        "price": 60
-      },
-      {
-        "name": "DUO",
-        "nameKey": null,
-        "description": "composition x2",
-        "descKey": null,
-        "price": 115
-      },
-      {
-        "name": "TRIO",
-        "nameKey": null,
-        "description": "composition x3",
-        "descKey": null,
-        "price": 175
+        "price": null,
+        "options": [
+          {
+            "id": "formula",
+            "labelKey": "chooseFormula",
+            "choices": [
+              {
+                "name": "SOLO",
+                "description": "composition x1",
+                "price": 60
+              },
+              {
+                "name": "DUO",
+                "description": "composition x2",
+                "price": 115
+              },
+              {
+                "name": "TRIO",
+                "description": "composition x3",
+                "price": 175
+              }
+            ]
+          }
+        ]
       }
     ],
     "note": "Composition"

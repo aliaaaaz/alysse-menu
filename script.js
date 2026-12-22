@@ -1,5 +1,18 @@
 const translations = {
     fr: {
+        welcomeKicker: "Bienvenue chez Alysse",
+        welcomeLine: "Un salon de thé hors du temps, où chaque heure est un enchantement.",
+        welcomeCta: "Découvrir la carte",
+        welcomeStory: "Notre histoire",
+        changeLanguageLabel: "Changer de langue",
+        chooseFormula: "Choisissez votre formule",
+        chooseUniverse: "Choisissez votre univers",
+        fromPrice: "dès",
+        compositionLabel: "Composition",
+        totalLabel: "Total",
+        unavailableToday: "Indisponible aujourd'hui",
+        featuredLabel: "Signature",
+        closeLabel: "Fermer",
         exploreMenu: "Explorer le menu",
         languageSwitcherLabel: "Choisir la langue",
         menuCategoriesLabel: "Catégories du menu",
@@ -61,6 +74,19 @@ const translations = {
         thanksTitle: "REMERCIEMENT"
     },
     en: {
+        welcomeKicker: "Welcome to Alysse",
+        welcomeLine: "A timeless tea salon where every hour is an enchantment.",
+        welcomeCta: "Explore the menu",
+        welcomeStory: "Our story",
+        changeLanguageLabel: "Change language",
+        chooseFormula: "Choose your set",
+        chooseUniverse: "Choose your universe",
+        fromPrice: "from",
+        compositionLabel: "What's inside",
+        totalLabel: "Total",
+        unavailableToday: "Unavailable today",
+        featuredLabel: "Signature",
+        closeLabel: "Close",
         exploreMenu: "Explore the menu",
         languageSwitcherLabel: "Choose language",
         menuCategoriesLabel: "Menu categories",
@@ -122,6 +148,19 @@ const translations = {
         thanksTitle: "ACKNOWLEDGEMENTS"
     },
     ar: {
+        welcomeKicker: "أهلاً بكم في أليس",
+        welcomeLine: "صالون شاي خارج الزمن، حيث كل ساعة لحظة ساحرة.",
+        welcomeCta: "اكتشفوا القائمة",
+        welcomeStory: "قصتنا",
+        changeLanguageLabel: "تغيير اللغة",
+        chooseFormula: "اختاروا الصيغة",
+        chooseUniverse: "اختاروا عالمكم",
+        fromPrice: "ابتداءً من",
+        compositionLabel: "المكوّنات",
+        totalLabel: "المجموع",
+        unavailableToday: "غير متوفر اليوم",
+        featuredLabel: "توقيع أليس",
+        closeLabel: "إغلاق",
         exploreMenu: "استكشفوا القائمة",
         languageSwitcherLabel: "اختروا اللغة",
         menuCategoriesLabel: "أقسام القائمة",
@@ -183,6 +222,19 @@ const translations = {
         thanksTitle: "شكر وتقدير"
     },
     it: {
+        welcomeKicker: "Benvenuti da Alysse",
+        welcomeLine: "Un salotto del tè senza tempo, dove ogni ora è un incanto.",
+        welcomeCta: "Scoprite il menu",
+        welcomeStory: "La nostra storia",
+        changeLanguageLabel: "Cambia lingua",
+        chooseFormula: "Scegliete la formula",
+        chooseUniverse: "Scegliete il vostro universo",
+        fromPrice: "da",
+        compositionLabel: "Composizione",
+        totalLabel: "Totale",
+        unavailableToday: "Non disponibile oggi",
+        featuredLabel: "Signature",
+        closeLabel: "Chiudi",
         exploreMenu: "Esplora il menu",
         languageSwitcherLabel: "Scegli la lingua",
         menuCategoriesLabel: "Categorie del menu",
@@ -244,6 +296,19 @@ const translations = {
         thanksTitle: "RINGRAZIAMENTI"
     },
     de: {
+        welcomeKicker: "Willkommen bei Alysse",
+        welcomeLine: "Ein zeitloser Teesalon, in dem jede Stunde ein Zauber ist.",
+        welcomeCta: "Zur Karte",
+        welcomeStory: "Unsere Geschichte",
+        changeLanguageLabel: "Sprache wechseln",
+        chooseFormula: "Wählen Sie Ihre Formel",
+        chooseUniverse: "Wählen Sie Ihre Welt",
+        fromPrice: "ab",
+        compositionLabel: "Zusammensetzung",
+        totalLabel: "Gesamt",
+        unavailableToday: "Heute nicht verfügbar",
+        featuredLabel: "Signature",
+        closeLabel: "Schließen",
         exploreMenu: "Menü entdecken",
         languageSwitcherLabel: "Sprache auswählen",
         menuCategoriesLabel: "Menükategorien",
@@ -369,7 +434,18 @@ function buildCategoryNavigation() {
         links.append(link);
     });
 
-    document.querySelector('.language-switcher')?.after(nav);
+    // Compact language button: languages live on the welcome screen.
+    const langButton = document.createElement('button');
+    langButton.type = 'button';
+    langButton.className = 'nav-lang';
+    langButton.dataset.translateLabel = 'changeLanguageLabel';
+    langButton.addEventListener('click', () => {
+        document.querySelector('.language-switcher')?.scrollIntoView({ block: 'center' });
+        document.querySelector('.lang-btn.active')?.focus({ preventScroll: true });
+    });
+    nav.prepend(langButton);
+
+    document.querySelector('.menu-tools')?.before(nav);
 }
 
 function changeLanguage(lang, buttonElement) {
@@ -406,9 +482,13 @@ function changeLanguage(lang, buttonElement) {
         }
     });
 
-    document.querySelectorAll('.item-name, .item-desc').forEach(element => {
+    document.querySelectorAll('.item-name, .item-desc, .opt-name, .opt-desc').forEach(element => {
         translateTextNodes(element, selected);
     });
+
+    const navLang = document.querySelector('.nav-lang');
+    if (navLang) navLang.textContent = selected === 'ar' ? 'ع' : selected.toUpperCase();
+    document.dispatchEvent(new CustomEvent('alysse:language', { detail: selected }));
 
     document.querySelectorAll('.category-links a').forEach(link => {
         const heading = document.querySelector(link.getAttribute('href'))?.querySelector('.category-title');

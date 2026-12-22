@@ -4,6 +4,8 @@
   const search = document.querySelector("#search");
   const clear = document.querySelector("#clear-search");
   const empty = document.querySelector("#no-results");
+  const sheet = document.querySelector("#dish-sheet");
+  const sheetBody = sheet.querySelector(".sheet-body");
 
   // Translation keys (see script.js) for each category's title and note.
   const titleKeys = {
@@ -26,7 +28,7 @@
   };
   const fallbackNotes = { savoryWaffleToast: "Le Réveil de la Magie" };
 
-  // Line icons (24×24, drawn with currentColor) shown beside each item.
+  // Small line icons (24×24, currentColor) shown beside each item.
   const icons = {
     sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/>',
     plate: '<circle cx="13" cy="12" r="5.5"/><path d="M3 4v5a1.5 1.5 0 0 0 3 0V4M4.5 10v10"/><path d="M21 4c-1.3 0-2 2-2 5h2v11"/>',
@@ -59,81 +61,296 @@
   const iconMarkup = (categoryId) =>
     `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">${icons[categoryIcons[categoryId] || "flower"]}</svg>`;
 
+  // Larger drawings in the style of the printed menu's line art (80×64).
+  const petals = (cx, cy) => [[0, -4], [3.8, -1.2], [2.35, 3.2], [-2.35, 3.2], [-3.8, -1.2]]
+    .map(([dx, dy]) => `<circle cx="${cx + dx}" cy="${cy + dy}" r="2.6"/>`).join("") + `<circle cx="${cx}" cy="${cy}" r="1.1"/>`;
+  const art = {
+    teacup: '<ellipse cx="40" cy="53" rx="24" ry="4"/><path d="M21 28h32v7a16 16 0 0 1-32 0z"/><path d="M53 31c8 0 8 10 0 10"/>' +
+      '<path d="M33 22c-3-4 3-6 0-11M41 22c-3-4 3-6 0-11"/>' + petals(37, 38),
+    glass: '<path d="M28 15h24l-3.5 41h-17z"/><path d="M29 26h22"/><path d="M44 15l6-11h5"/>' +
+      '<circle cx="53" cy="17" r="6.5"/><path d="M53 10.5v13M46.5 17h13M48.4 12.4l9.2 9.2M57.6 12.4l-9.2 9.2"/><path d="M33 36l3 3M42 42l3-3M36 48l3 2"/>',
+    sprig: '<path d="M40 58V24M40 50c-4-8-9-12-12-16M40 46c4-7 8-10 12-13"/>' +
+      '<path d="M40 54c-7 0-10-4-11-7 4 0 9 2 11 7zM40 54c7 0 10-4 11-7-4 0-9 2-11 7z"/>' +
+      petals(40, 19) + petals(27, 32) + petals(53, 31)
+  };
+  const categoryArt = {
+    breakfast: "sprig", brunch: "sprig", eggs: "sprig", savoryWaffleToast: "sprig", croissandwiches: "sprig",
+    patisserie: "stand", tarts: "stand", macarons: "stand", wonderland: "stand", cafeGourmand: "stand",
+    teaTime: "stand", chocoTime: "teacup", tableAlysse: "stand", sweetBreak: "stand", saintSebastian: "stand",
+    classicHotDrinks: "teacup", specialHotDrinks: "teacup", tchaba: "teacup",
+    water: "glass", iceTea: "glass", iceCream: "glass", iceCoffee: "glass", cocktails: "glass", juices: "glass",
+    frappuccino: "glass", smoothies: "glass", detox: "glass", milkshakes: "glass",
+    painPerdu: "sprig", waffles: "sprig", pancakes: "sprig", crepes: "sprig"
+  };
+  // The tiered stand is a hand-drawn illustration; the others are drawn as SVG.
+  const artMarkup = (name) => name === "stand"
+    ? '<img src="assets/illustrations/tiered-stand.png" alt="" width="402" height="480" loading="lazy">'
+    : `<svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">${art[name] || art.sprig}</svg>`;
+
+  // Helpers shared by the menu rows and the dish card.
+  const lang = () => document.documentElement.lang || "fr";
+  const ui = (key) => {
+    const all = typeof translations !== "undefined" ? translations : {};
+    return all[lang()]?.[key] ?? all.fr?.[key] ?? key;
+  };
+  const localize = (element) => {
+    if (typeof translateTextNodes === "function") translateTextNodes(element, lang());
+    return element;
+  };
+  const make = (tag, className, text) => {
+    const element = document.createElement(tag);
+    if (className) element.className = className;
+    if (text != null) element.textContent = text;
+    return element;
+  };
+  // Multi-line descriptions (La table d'Alysse) keep one text node per line,
+  // so each line matches its own keyed translation (…description.001.1, .2, …).
+  const description = (tag, className, text, key) => {
+    const element = make(tag, className);
+    if (key) element.dataset.catalogKey = key;
+    text.split(/\r?\n/).map((line) => line.trim().replace(/\s*•$/, "")).filter(Boolean).forEach((line, index) => {
+      if (index) element.append(document.createElement("br"));
+      element.append(line);
+    });
+    return element;
+  };
+  const translatable = (tag, className, text, key) => {
+    const element = make(tag, className, text);
+    if (key) element.dataset.catalogKey = key;
+    return element;
+  };
+  const priceText = (tag, className, value, prefixKey) => {
+    const element = make(tag, className);
+    if (prefixKey) {
+      const prefix = make("span", "price-prefix", ui(prefixKey));
+      prefix.dataset.translate = prefixKey;
+      element.append(prefix, " ");
+    }
+    const currency = make("span", "currency", ui("currency"));
+    currency.dataset.translate = "currency";
+    element.append(document.createTextNode(value + " "), currency);
+    return element;
+  };
+
+  // Options model, reused by the cart in phase 3.
+  // A choice with `price` sets the item's price (formulas: 3/6/9 pièces, SOLO/DUO/TRIO).
+  const lowestPrice = (item) => {
+    if (item.price != null) return item.price;
+    const prices = (item.options || []).flatMap((group) => group.choices.map((choice) => choice.price)).filter((p) => p != null);
+    return prices.length ? Math.min(...prices) : null;
+  };
+  const priceFor = (item, selection) => {
+    let price = item.price ?? null;
+    (item.options || []).forEach((group) => {
+      const choice = group.choices[selection[group.id]];
+      if (choice?.price != null) price = choice.price;
+    });
+    const priced = (item.options || []).filter((group) => group.choices.some((c) => c.price != null));
+    return priced.every((group) => selection[group.id] != null) ? price : null;
+  };
+
+  let pickerCount = 0;
+  function buildOptionPicker(item, onChange) {
+    const selection = {};
+    const wrapper = make("div", "opt-picker");
+    (item.options || []).forEach((group) => {
+      const name = `opt-${++pickerCount}-${group.id}`;
+      const fieldset = make("fieldset", "opt-group");
+      const legend = make("legend", "opt-legend", ui(group.labelKey));
+      legend.dataset.translate = group.labelKey;
+      const choices = make("div", "opt-choices");
+      choices.classList.toggle("has-prices", group.choices.some((c) => c.price != null));
+      group.choices.forEach((choice, index) => {
+        const label = make("label", "opt-choice");
+        const input = make("input");
+        input.type = "radio";
+        input.name = name;
+        input.value = index;
+        input.addEventListener("change", () => {
+          selection[group.id] = index;
+          onChange?.({ ...selection });
+        });
+        label.append(input, localize(translatable("span", "opt-name", choice.name, choice.nameKey)));
+        if (choice.price != null) label.append(priceText("span", "opt-price", choice.price));
+        if (choice.description) label.append(localize(translatable("span", "opt-desc", choice.description, choice.descKey)));
+        choices.append(label);
+      });
+      fieldset.append(legend, choices);
+      wrapper.append(fieldset);
+    });
+    return { element: wrapper, selection };
+  }
+
+  // Compact summary of the options shown on the menu row, like the printed menu.
+  function buildOptionStrip(item) {
+    const strip = make("div", "opt-strip");
+    item.options.forEach((group) => {
+      const line = make("ul", "opt-strip-line");
+      group.choices.forEach((choice) => {
+        const entry = make("li");
+        entry.append(translatable("span", "opt-name", choice.name, choice.nameKey));
+        if (choice.price != null) entry.append(" ", priceText("span", "opt-price", choice.price));
+        line.append(entry);
+      });
+      strip.append(line);
+    });
+    return strip;
+  }
+
+  const badgesFor = (item) => {
+    const badges = [];
+    if (item.featured) badges.push(["featuredLabel", "is-featured"]);
+    if (item.available === false) badges.push(["unavailableToday", "is-unavailable"]);
+    return badges.map(([key, className]) => {
+      const badge = make("span", `item-badge ${className}`, ui(key));
+      badge.dataset.translate = key;
+      return badge;
+    });
+  };
+
+  // ---- Menu sections ----
   data.forEach((category) => {
     const section = document.createElement("section");
     section.className = "menu-category";
     section.dataset.categoryId = category.categoryId;
-    const heading = document.createElement("div");
-    heading.className = "section-heading";
-    const title = document.createElement("h2");
-    title.className = "category-title";
+    const heading = make("div", "section-heading");
+    const drawing = make("div", "section-art");
+    drawing.setAttribute("aria-hidden", "true");
+    drawing.innerHTML = artMarkup(categoryArt[category.categoryId]);
+    const title = make("h2", "category-title", category.category);
     if (titleKeys[category.categoryId]) title.dataset.translate = titleKeys[category.categoryId];
-    title.textContent = category.category;
-    heading.append(title);
+    heading.append(drawing, title);
     section.append(heading);
     const noteText = category.note || fallbackNotes[category.categoryId];
     if (noteText) {
-      const note = document.createElement("p");
-      note.className = "section-subtitle";
+      const note = make("p", "section-subtitle", noteText);
       if (noteKeys[category.categoryId]) note.dataset.translate = noteKeys[category.categoryId];
-      note.textContent = noteText;
       section.append(note);
     }
-    const list = document.createElement("div");
-    list.className = "item-list";
+    const list = make("div", "item-list");
     category.items.forEach((item) => {
-      const menuItem = document.createElement("div");
-      menuItem.className = "menu-item";
+      const menuItem = make("div", "menu-item");
+      if (item.available === false) menuItem.classList.add("is-unavailable");
 
       // French source text, so a French search works in every language.
-      menuItem.dataset.search = [item.name, item.description, category.category].join(" ").toLocaleLowerCase("fr");
+      const choiceNames = (item.options || []).flatMap((group) => group.choices.map((c) => `${c.name} ${c.description || ""}`));
+      menuItem.dataset.search = [item.name, item.description, category.category, ...choiceNames].join(" ").toLocaleLowerCase("fr");
 
-      const icon = document.createElement("div");
-      icon.className = "item-icon";
+      const icon = make("div", "item-icon");
       icon.setAttribute("aria-hidden", "true");
       icon.innerHTML = iconMarkup(category.categoryId);
       menuItem.append(icon);
 
-      const itemInfo = document.createElement("div");
-      itemInfo.className = "item-info";
-
-      const itemHeader = document.createElement("div");
-      itemHeader.className = "item-header";
-
-      const itemTitle = document.createElement("h3");
-      itemTitle.className = "item-name";
-      itemTitle.dataset.catalogKey = item.nameKey;
-      itemTitle.textContent = item.name;
-      itemHeader.append(itemTitle);
-
+      const itemInfo = make("div", "item-info");
+      const itemHeader = make("div", "item-header");
+      itemHeader.append(translatable("h3", "item-name", item.name, item.nameKey));
       if (item.price != null) {
-        const priceSpan = document.createElement("span");
-        priceSpan.className = "item-price";
-        const currency = document.createElement("span");
-        currency.className = "currency";
-        currency.dataset.translate = "currency";
-        currency.textContent = "dh";
-        priceSpan.append(document.createTextNode(item.price + " "), currency);
-        itemHeader.append(priceSpan);
+        itemHeader.append(priceText("span", "item-price", item.price));
+      } else if (item.options) {
+        itemHeader.append(priceText("span", "item-price", lowestPrice(item), "fromPrice"));
       }
-
       itemInfo.append(itemHeader);
-
-      if (item.description) {
-        const desc = document.createElement("p");
-        desc.className = "item-desc";
-        desc.dataset.catalogKey = item.descKey;
-        desc.textContent = item.description;
-        itemInfo.append(desc);
+      if (item.description) itemInfo.append(description("p", "item-desc", item.description, item.descKey));
+      if (item.options) itemInfo.append(buildOptionStrip(item));
+      const badges = badgesFor(item);
+      if (badges.length) {
+        const holder = make("div", "item-badges");
+        holder.append(...badges);
+        itemInfo.append(holder);
       }
 
       menuItem.append(itemInfo);
+      if (item.name) {
+        menuItem.tabIndex = 0;
+        menuItem.setAttribute("role", "button");
+        menuItem.setAttribute("aria-haspopup", "dialog");
+        menuItem.addEventListener("click", () => openSheet(item, category, menuItem));
+        menuItem.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openSheet(item, category, menuItem);
+          }
+        });
+      }
       list.append(menuItem);
     });
     section.append(list);
     container.append(section);
   });
 
+  empty.querySelector(".empty-art").innerHTML = artMarkup("teacup");
+
+  // ---- Dish card (bottom sheet on phones, centred card on larger screens) ----
+  let current = null;
+
+  function splitParts(text) {
+    return text.split(/\s*[•\n]\s*|,(?![^()]*\))\s*/).map((part) => part.trim()).filter(Boolean);
+  }
+
+  function openSheet(item, category, row) {
+    current = { item, category, row };
+    sheet.style.setProperty("--section-accent", row.closest(".menu-category")?.style.getPropertyValue("--section-accent") || "");
+    sheet.classList.toggle("is-unavailable", item.available === false);
+
+    const close = make("button", "sheet-close", "×");
+    close.type = "button";
+    close.setAttribute("aria-label", ui("closeLabel"));
+    close.addEventListener("click", () => sheet.close());
+
+    const drawing = make("div", "sheet-art");
+    drawing.setAttribute("aria-hidden", "true");
+    drawing.innerHTML = artMarkup(categoryArt[category.categoryId]);
+
+    const categoryName = make("p", "sheet-category", row.closest(".menu-category")?.querySelector(".category-title")?.textContent.trim() || category.category);
+    const name = localize(translatable("h2", "sheet-name", item.name, item.nameKey));
+    name.id = "sheet-title";
+
+    const parts = [make("div", "sheet-grip"), close, drawing, categoryName, name];
+    const badges = badgesFor(item);
+    if (badges.length) {
+      const holder = make("div", "item-badges");
+      holder.append(...badges);
+      parts.push(holder);
+    }
+
+    if (item.description) {
+      const source = localize(description("p", "", item.description, item.descKey));
+      const list = make("ul", "sheet-parts");
+      splitParts(source.textContent).forEach((part) => list.append(make("li", "", part)));
+      parts.push(make("h3", "sheet-label", ui("compositionLabel")), list);
+    }
+
+    const total = make("div", "sheet-total");
+    const renderTotal = (selection) => {
+      const price = priceFor(item, selection);
+      const label = item.options ? (price != null ? "totalLabel" : "fromPrice") : null;
+      total.replaceChildren(make("span", "sheet-total-label", label ? ui(label) : ""));
+      total.append(priceText("span", "sheet-price", price ?? lowestPrice(item)));
+    };
+
+    if (item.options) {
+      const picker = buildOptionPicker(item, renderTotal);
+      parts.push(picker.element);
+    }
+    renderTotal({});
+    if (lowestPrice(item) != null) parts.push(total);
+
+    sheetBody.replaceChildren(...parts);
+    if (!sheet.open) sheet.showModal();
+    close.focus();
+  }
+
+  sheet.addEventListener("click", (event) => {
+    if (event.target === sheet) sheet.close();
+  });
+  sheet.addEventListener("close", () => {
+    current?.row.focus({ preventScroll: true });
+  });
+  document.addEventListener("alysse:language", () => {
+    if (sheet.open && current) openSheet(current.item, current.category, current.row);
+  });
+
+  // ---- Search ----
   function filterMenu() {
     const query = search.value.trim().toLocaleLowerCase();
     let visibleCount = 0;
