@@ -665,6 +665,27 @@ window.ALysseMenu = [
     "categoryId": "wonderland",
     "items": [
       {
+        "name": "3 Pièces",
+        "nameKey": null,
+        "description": "",
+        "descKey": null,
+        "price": 25
+      },
+      {
+        "name": "6 Pièces",
+        "nameKey": null,
+        "description": "",
+        "descKey": null,
+        "price": 48
+      },
+      {
+        "name": "9 Pièces",
+        "nameKey": null,
+        "description": "",
+        "descKey": null,
+        "price": 79
+      },
+      {
         "name": "Plaisir Marocain",
         "nameKey": "catalog.wonderland.name.001",
         "description": "Sélection de pâtisseries marocaines. \"Pâtisserie marocaine du jour\"",
@@ -758,6 +779,27 @@ window.ALysseMenu = [
         "description": "• Boisson chaud aux choix • \r\n                    • Croque maison • \r\n                    • 2 mignardise • \r\n                    • un Choux • \r\n                    • un macaron",
         "descKey": "catalog.tableAlysse.description.001",
         "price": null
+      },
+      {
+        "name": "SOLO",
+        "nameKey": null,
+        "description": "composition x1",
+        "descKey": null,
+        "price": 60
+      },
+      {
+        "name": "DUO",
+        "nameKey": null,
+        "description": "composition x2",
+        "descKey": null,
+        "price": 115
+      },
+      {
+        "name": "TRIO",
+        "nameKey": null,
+        "description": "composition x3",
+        "descKey": null,
+        "price": 175
       }
     ],
     "note": "Composition"
