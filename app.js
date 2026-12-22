@@ -297,9 +297,22 @@
     close.setAttribute("aria-label", ui("closeLabel"));
     close.addEventListener("click", () => sheet.close());
 
-    const drawing = make("div", "sheet-art");
-    drawing.setAttribute("aria-hidden", "true");
-    drawing.innerHTML = artMarkup(categoryArt[category.categoryId]);
+    // A verified photo when the dish has one; otherwise the line drawing.
+    let drawing;
+    if (item.photo) {
+      drawing = make("figure", "sheet-photo");
+      const img = make("img");
+      img.src = item.photo.src;
+      img.width = item.photo.width;
+      img.height = item.photo.height;
+      img.decoding = "async";
+      img.alt = "";
+      drawing.append(img);
+    } else {
+      drawing = make("div", "sheet-art");
+      drawing.setAttribute("aria-hidden", "true");
+      drawing.innerHTML = artMarkup(categoryArt[category.categoryId]);
+    }
 
     const categoryName = make("p", "sheet-category", row.closest(".menu-category")?.querySelector(".category-title")?.textContent.trim() || category.category);
     const name = localize(translatable("h2", "sheet-name", item.name, item.nameKey));

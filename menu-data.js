@@ -666,6 +666,11 @@ window.ALysseMenu = [
     "items": [
       {
         "name": "Alysse Tree",
+        "photo": {
+          "src": "assets/photos/alysse-tree.webp",
+          "width": 720,
+          "height": 900
+        },
         "nameKey": null,
         "description": "",
         "descKey": null,
