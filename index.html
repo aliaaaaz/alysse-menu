@@ -9,22 +9,30 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="language-switcher" data-translate-label="languageSwitcherLabel">
-    <button onclick="changeLanguage('fr', this)" class="lang-btn active">Français</button>
-    <button onclick="changeLanguage('en', this)" class="lang-btn">English</button>
-    <button onclick="changeLanguage('ar', this)" class="lang-btn">العربية</button>
-    <button onclick="changeLanguage('it', this)" class="lang-btn">Italiano</button>
-    <button onclick="changeLanguage('de', this)" class="lang-btn">Deutsch</button>
-</div>
-    <!-- صفحة الغلاف الترحيبية -->
-    <div class="cover-page">
+    <!-- صفحة الاستقبال: القوس والزهرة واختيار اللغة -->
+    <header class="welcome" id="welcome">
         <div class="cover-border">
             <img class="cover-art" src="assets/cover-art.jpg" alt="">
             <h1 class="sr-only">ALYSSE — Salon de thé</h1>
         </div>
-    </div>
+        <div class="welcome-text">
+            <p class="welcome-kicker" data-translate="welcomeKicker">Bienvenue chez Alysse</p>
+            <p class="welcome-line" data-translate="welcomeLine">Un salon de thé hors du temps, où chaque heure est un enchantement.</p>
+        </div>
+        <div class="language-switcher" role="group" data-translate-label="languageSwitcherLabel" aria-label="Choisir la langue">
+            <button onclick="changeLanguage('fr', this)" class="lang-btn active" lang="fr">Français</button>
+            <button onclick="changeLanguage('en', this)" class="lang-btn" lang="en">English</button>
+            <button onclick="changeLanguage('ar', this)" class="lang-btn" lang="ar">العربية</button>
+            <button onclick="changeLanguage('it', this)" class="lang-btn" lang="it">Italiano</button>
+            <button onclick="changeLanguage('de', this)" class="lang-btn" lang="de">Deutsch</button>
+        </div>
+        <div class="welcome-actions">
+            <a class="welcome-cta" href="#menu" data-translate="welcomeCta">Découvrir la carte</a>
+            <a class="welcome-link" href="#story" data-translate="welcomeStory">Notre histoire</a>
+        </div>
+    </header>
     <!-- صفحة القصة -->
-    <section class="story-page">
+    <section class="story-page" id="story">
         <div class="story-frame">
             <div class="story-arch">
                 <h2 class="story-title" data-translate="storyTitle">L'HISTOIRE<br><span>D'ALYSSE</span></h2>
@@ -46,187 +54,26 @@
     </section>
 
     <!-- Menu Tools: Search + Category Navigation -->
-    <div class="menu-tools">
+    <div class="menu-tools" id="menu">
       <label class="search">
-        <span class="search__icon" aria-hidden="true">⌕</span>
+        <svg class="search__icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/></svg>
         <span class="sr-only" data-translate="searchPlaceholder">Rechercher un produit</span>
-        <input id="search" type="search" placeholder="Rechercher un plat ou une boisson…" autocomplete="off">
-        <button id="clear-search" type="button" aria-label="Effacer la recherche" hidden>×</button>
+        <input id="search" type="search" placeholder="Rechercher un plat ou une boisson…" data-translate-placeholder="searchPlaceholder" autocomplete="off">
+        <button id="clear-search" type="button" aria-label="Effacer la recherche" data-translate-label="clearSearch" hidden>×</button>
       </label>
-      <nav id="category-nav" class="category-nav" aria-label="Catégories du menu"></nav>
     </div>
 
     <!-- Menu Sections (populated by app.js from menu-data.js) -->
     <div id="menu-sections" class="menu-sections" aria-live="polite"></div>
-    <p id="no-results" class="no-results" hidden>Aucun résultat. Essayez un autre mot.</p>
+    <div id="no-results" class="no-results" hidden>
+        <span class="empty-art" aria-hidden="true"></span>
+        <p data-translate="noResults">Aucun résultat. Essayez un autre mot.</p>
+    </div>
 
-<!-- قسم الفطور الصباحي (البداية الصحيحة) -->
-    <section class="menu-category" data-category-id="breakfast">
-        <h2 class="category-title" data-translate="breakfastTitle">Petits Déjeuners</h2>
-        <p class="section-subtitle">Toutes nos formules sont servies avec une boisson chaude classique au choix, jus d'orange</p>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الفطور Brunches -->
-    <section class="menu-category" data-category-id="brunch">
-        <h2 class="category-title" data-translate="brunchTitle">Brunches</h2>
-        <p class="section-subtitle">Toutes nos brunchs sont servie avec une boisson chaud classique au choix, jus de fruit. jusqu'à 16h</p>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم البيض والأومليت -->
-    <section class="menu-category" data-category-id="eggs">
-        <h2 class="category-title" data-translate="eggsTitle">Oeufs / Omelettes</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الوافل والتواست المالح -->
-    <section class="menu-category" data-category-id="savoryWaffleToast">
-        <h2 class="category-title" data-translate="gaufreSaleeTitle">Gaufre / Toast - Salée</h2>
-        <p class="section-subtitle" data-translate="gaufreSaleeKicker">Le Réveil de la Magie</p>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الكرواساندويتشات -->
-    <section class="menu-category" data-category-id="croissandwiches">
-        <h2 class="category-title" data-translate="croisandwichesTitle">Croissandwiches</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم المعجنات Patisserie -->
-    <section class="menu-category" data-category-id="patisserie">
-        <h2 class="category-title" data-translate="patisserieTitle">Patisserie</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم التارت -->
-    <section class="menu-category" data-category-id="tarts">
-        <h2 class="category-title" data-translate="tartesTitle">Les tartes</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الماكرون -->
-    <section class="menu-category" data-category-id="macarons">
-        <h2 class="category-title" data-translate="macaronsTitle">Macarons</h2>
-        <p class="section-subtitle">Découvrez notre sélection de macarons - 8dh / Pièce</p>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم المشروبات الساخنة الكلاسيكية -->
-    <section class="menu-category" data-category-id="classicHotDrinks">
-        <h2 class="category-title" data-translate="hotDrinksClassicTitle">Boissons Chaudes Classic</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم المشروبات الساخنة الخاصة -->
-    <section class="menu-category" data-category-id="specialHotDrinks">
-        <h2 class="category-title" data-translate="hotDrinksSpecialTitle">Boissons Chaudes Spéciales</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم المياه -->
-    <section class="menu-category" data-category-id="water">
-        <h2 class="category-title" data-translate="waterTitle">Eau</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم تشكيلة شاي تشابا -->
-    <section class="menu-category" data-category-id="tchaba">
-        <h2 class="category-title" data-translate="tchabaTitle">Sélections De Tchaba</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الشاي المثلج -->
-    <section class="menu-category" data-category-id="iceTea">
-        <h2 class="category-title" data-translate="iceTeaTitle">Ice Tea</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم المثلجات -->
-    <section class="menu-category" data-category-id="iceCream">
-        <h2 class="category-title" data-translate="iceCreamTitle">Ice Cream</h2>
-        <p class="section-subtitle">Sélection de glaces à Votre choix - 18 dh / boule</p>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم القهوة المثلجة -->
-    <section class="menu-category" data-category-id="iceCoffee">
-        <h2 class="category-title" data-translate="iceCoffeeTitle">Ice Coffee</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم أليس في بلاد العجائب -->
-    <section class="menu-category" data-category-id="wonderland">
-        <h2 class="category-title" data-translate="wonderlandTitle">Alysse Au Pays Des Merveilles</h2>
-        <p class="section-subtitle">Alysse Tree - Formules Pâtisserie</p>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم القهوة الذواقة -->
-    <section class="menu-category" data-category-id="cafeGourmand">
-        <h2 class="category-title" data-translate="cafeGourmandTitle">Café Gourmand</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم موعد الشاي -->
-    <section class="menu-category" data-category-id="teaTime">
-        <h2 class="category-title" data-translate="teaTimeTitle">Tea Time</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم وقت الشوكولاتة -->
-    <section class="menu-category" data-category-id="chocoTime">
-        <h2 class="category-title" data-translate="chocoTimeTitle">Choco Time</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم طاولة أليس -->
-    <section class="menu-category" data-category-id="tableAlysse">
-        <h2 class="category-title" data-translate="tableAlysseTitle">La table d'Alysse</h2>
-        <p class="section-subtitle">Composition</p>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الاستراحة السكرية -->
-    <section class="menu-category" data-category-id="sweetBreak">
-        <h2 class="category-title" data-translate="pauseSucreeTitle">Pause Sucrée</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الخبز الفرنسي -->
-    <section class="menu-category" data-category-id="painPerdu">
-        <h2 class="category-title" data-translate="painPerduTitle">Pain Perdu</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم سان سباستيان -->
-    <section class="menu-category" data-category-id="saintSebastian">
-        <h2 class="category-title" data-translate="saintSebastianTitle">Saint Sebastian</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الوافل -->
-    <section class="menu-category" data-category-id="waffles">
-        <h2 class="category-title" data-translate="gaufresTitle">Nos Gaufres</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم البان كيك -->
-    <section class="menu-category" data-category-id="pancakes">
-        <h2 class="category-title" data-translate="pancakesTitle">Nos Pancakes</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الكريب -->
-    <section class="menu-category" data-category-id="crepes">
-        <h2 class="category-title" data-translate="crepesTitle">Nos Crêpes</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الكوكتيلات -->
-    <section class="menu-category" data-category-id="cocktails">
-        <h2 class="category-title" data-translate="cocktailTitle">Cocktail</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم العصائر -->
-    <section class="menu-category" data-category-id="juices">
-        <h2 class="category-title" data-translate="jusTitle">Jus</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الفرابتشينو -->
-    <section class="menu-category" data-category-id="frappuccino">
-        <h2 class="category-title" data-translate="frappuccinoTitle">Frappuccino</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم السموثيز -->
-    <section class="menu-category" data-category-id="smoothies">
-        <h2 class="category-title" data-translate="smoothiesTitle">Smoothies</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الديتوكس -->
-    <section class="menu-category" data-category-id="detox">
-        <h2 class="category-title" data-translate="detoxTitle">Detox</h2>
-        <div class="item-list"></div>
-    </section>
-    <!-- قسم الميلك شيك والأورنج شيك -->
-    <section class="menu-category" data-category-id="milkshakes">
-        <h2 class="category-title" data-translate="milkshakesTitle">Milkshakes Orangeshakes</h2>
-        <div class="item-list"></div>
-    </section>
+    <!-- بطاقة الطبق (تُملأ من app.js) -->
+    <dialog id="dish-sheet" class="dish-sheet" aria-labelledby="sheet-title">
+        <div class="sheet-body"></div>
+    </dialog>
 
 <!-- صفحة الشكر والخاتمة Remerciement -->
     <section class="story-page" style="text-align: center; padding: 40px 20px;">

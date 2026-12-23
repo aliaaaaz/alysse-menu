@@ -1,5 +1,18 @@
 const translations = {
     fr: {
+        welcomeKicker: "Bienvenue chez Alysse",
+        welcomeLine: "Un salon de thé hors du temps, où chaque heure est un enchantement.",
+        welcomeCta: "Découvrir la carte",
+        welcomeStory: "Notre histoire",
+        changeLanguageLabel: "Changer de langue",
+        chooseFormula: "Choisissez votre formule",
+        chooseUniverse: "Choisissez votre univers",
+        fromPrice: "dès",
+        compositionLabel: "Composition",
+        totalLabel: "Total",
+        unavailableToday: "Indisponible aujourd'hui",
+        featuredLabel: "Signature",
+        closeLabel: "Fermer",
         exploreMenu: "Explorer le menu",
         languageSwitcherLabel: "Choisir la langue",
         menuCategoriesLabel: "Catégories du menu",
@@ -48,9 +61,32 @@ const translations = {
         smoothiesTitle: "Smoothies",
         detoxTitle: "Detox",
         milkshakesTitle: "Milkshakes Orangeshakes",
+        searchPlaceholder: "Rechercher un plat ou une boisson…",
+        clearSearch: "Effacer la recherche",
+        noResults: "Aucun résultat. Essayez un autre mot.",
+        currency: "dh",
+        breakfastNote: "Toutes nos formules sont servies avec une boisson chaude classique au choix, jus d'orange",
+        brunchNote: "Toutes nos brunchs sont servie avec une boisson chaud classique au choix, jus de fruit. jusqu'à 16h",
+        macaronsNote: "Découvrez notre sélection de macarons - 8dh / Pièce",
+        iceCreamNote: "Sélection de glaces à Votre choix - 18 dh / boule",
+        wonderlandNote: "Alysse Tree - Formules Pâtisserie",
+        tableAlysseNote: "Composition",
         thanksTitle: "REMERCIEMENT"
     },
     en: {
+        welcomeKicker: "Welcome to Alysse",
+        welcomeLine: "A timeless tea salon where every hour is an enchantment.",
+        welcomeCta: "Explore the menu",
+        welcomeStory: "Our story",
+        changeLanguageLabel: "Change language",
+        chooseFormula: "Choose your set",
+        chooseUniverse: "Choose your universe",
+        fromPrice: "from",
+        compositionLabel: "What's inside",
+        totalLabel: "Total",
+        unavailableToday: "Unavailable today",
+        featuredLabel: "Signature",
+        closeLabel: "Close",
         exploreMenu: "Explore the menu",
         languageSwitcherLabel: "Choose language",
         menuCategoriesLabel: "Menu categories",
@@ -99,9 +135,32 @@ const translations = {
         smoothiesTitle: "Smoothies",
         detoxTitle: "Detox",
         milkshakesTitle: "Milkshakes Orangeshakes",
+        searchPlaceholder: "Search for a dish or a drink…",
+        clearSearch: "Clear search",
+        noResults: "No results. Try another word.",
+        currency: "dh",
+        breakfastNote: "All our breakfast sets come with a classic hot drink of your choice and orange juice",
+        brunchNote: "All our brunches come with a classic hot drink of your choice and fruit juice. Served until 4 pm",
+        macaronsNote: "Discover our selection of macarons - 8 dh each",
+        iceCreamNote: "Ice cream flavours of your choice - 18 dh per scoop",
+        wonderlandNote: "Alysse Tree - Pastry sets",
+        tableAlysseNote: "Composition",
         thanksTitle: "ACKNOWLEDGEMENTS"
     },
     ar: {
+        welcomeKicker: "أهلاً بكم في أليس",
+        welcomeLine: "صالون شاي خارج الزمن، حيث كل ساعة لحظة ساحرة.",
+        welcomeCta: "اكتشفوا القائمة",
+        welcomeStory: "قصتنا",
+        changeLanguageLabel: "تغيير اللغة",
+        chooseFormula: "اختاروا الصيغة",
+        chooseUniverse: "اختاروا عالمكم",
+        fromPrice: "ابتداءً من",
+        compositionLabel: "المكوّنات",
+        totalLabel: "المجموع",
+        unavailableToday: "غير متوفر اليوم",
+        featuredLabel: "توقيع أليس",
+        closeLabel: "إغلاق",
         exploreMenu: "استكشفوا القائمة",
         languageSwitcherLabel: "اختروا اللغة",
         menuCategoriesLabel: "أقسام القائمة",
@@ -150,9 +209,32 @@ const translations = {
         smoothiesTitle: "السموثيز",
         detoxTitle: "مشروبات الديتوكس",
         milkshakesTitle: "الميلك شيك والأورنج شيك",
+        searchPlaceholder: "ابحثوا عن طبق أو مشروب…",
+        clearSearch: "مسح البحث",
+        noResults: "لا توجد نتائج. جرّبوا كلمة أخرى.",
+        currency: "درهم",
+        breakfastNote: "تُقدَّم جميع عروض الفطور مع مشروب ساخن كلاسيكي من اختياركم وعصير برتقال",
+        brunchNote: "تُقدَّم جميع وجبات البرانش مع مشروب ساخن كلاسيكي من اختياركم وعصير فواكه، حتى الساعة 4 مساءً",
+        macaronsNote: "اكتشفوا تشكيلة الماكرون لدينا - 8 دراهم للقطعة",
+        iceCreamNote: "نكهات مثلجات من اختياركم - 18 درهمًا للكرة",
+        wonderlandNote: "شجرة أليس - عروض الحلويات",
+        tableAlysseNote: "المكوّنات",
         thanksTitle: "شكر وتقدير"
     },
     it: {
+        welcomeKicker: "Benvenuti da Alysse",
+        welcomeLine: "Un salotto del tè senza tempo, dove ogni ora è un incanto.",
+        welcomeCta: "Scoprite il menu",
+        welcomeStory: "La nostra storia",
+        changeLanguageLabel: "Cambia lingua",
+        chooseFormula: "Scegliete la formula",
+        chooseUniverse: "Scegliete il vostro universo",
+        fromPrice: "da",
+        compositionLabel: "Composizione",
+        totalLabel: "Totale",
+        unavailableToday: "Non disponibile oggi",
+        featuredLabel: "Signature",
+        closeLabel: "Chiudi",
         exploreMenu: "Esplora il menu",
         languageSwitcherLabel: "Scegli la lingua",
         menuCategoriesLabel: "Categorie del menu",
@@ -201,9 +283,32 @@ const translations = {
         smoothiesTitle: "Smoothie",
         detoxTitle: "Bevande detox",
         milkshakesTitle: "Milkshake e orange shake",
+        searchPlaceholder: "Cerca un piatto o una bevanda…",
+        clearSearch: "Cancella la ricerca",
+        noResults: "Nessun risultato. Prova un'altra parola.",
+        currency: "dh",
+        breakfastNote: "Tutte le nostre colazioni sono servite con una bevanda calda classica a scelta e succo d'arancia",
+        brunchNote: "Tutti i nostri brunch sono serviti con una bevanda calda classica a scelta e succo di frutta. Fino alle 16",
+        macaronsNote: "Scoprite la nostra selezione di macaron - 8 dh al pezzo",
+        iceCreamNote: "Gelati ai gusti a scelta - 18 dh a pallina",
+        wonderlandNote: "Alysse Tree - Formule di pasticceria",
+        tableAlysseNote: "Composizione",
         thanksTitle: "RINGRAZIAMENTI"
     },
     de: {
+        welcomeKicker: "Willkommen bei Alysse",
+        welcomeLine: "Ein zeitloser Teesalon, in dem jede Stunde ein Zauber ist.",
+        welcomeCta: "Zur Karte",
+        welcomeStory: "Unsere Geschichte",
+        changeLanguageLabel: "Sprache wechseln",
+        chooseFormula: "Wählen Sie Ihre Formel",
+        chooseUniverse: "Wählen Sie Ihre Welt",
+        fromPrice: "ab",
+        compositionLabel: "Zusammensetzung",
+        totalLabel: "Gesamt",
+        unavailableToday: "Heute nicht verfügbar",
+        featuredLabel: "Signature",
+        closeLabel: "Schließen",
         exploreMenu: "Menü entdecken",
         languageSwitcherLabel: "Sprache auswählen",
         menuCategoriesLabel: "Menükategorien",
@@ -252,6 +357,16 @@ const translations = {
         smoothiesTitle: "Smoothies",
         detoxTitle: "Detox-Getränke",
         milkshakesTitle: "Milchshakes und Orangen-Shakes",
+        searchPlaceholder: "Gericht oder Getränk suchen…",
+        clearSearch: "Suche löschen",
+        noResults: "Keine Ergebnisse. Versuchen Sie ein anderes Wort.",
+        currency: "dh",
+        breakfastNote: "Alle Frühstücksangebote werden mit einem klassischen Heißgetränk nach Wahl und Orangensaft serviert",
+        brunchNote: "Alle Brunches werden mit einem klassischen Heißgetränk nach Wahl und Fruchtsaft serviert. Bis 16 Uhr",
+        macaronsNote: "Entdecken Sie unsere Macaron-Auswahl - 8 dh pro Stück",
+        iceCreamNote: "Eissorten nach Wahl - 18 dh pro Kugel",
+        wonderlandNote: "Alysse Tree - Konditorei-Angebote",
+        tableAlysseNote: "Zusammensetzung",
         thanksTitle: "DANKSAGUNG"
     }
 };
@@ -319,7 +434,18 @@ function buildCategoryNavigation() {
         links.append(link);
     });
 
-    document.querySelector('.language-switcher')?.after(nav);
+    // Compact language button: languages live on the welcome screen.
+    const langButton = document.createElement('button');
+    langButton.type = 'button';
+    langButton.className = 'nav-lang';
+    langButton.dataset.translateLabel = 'changeLanguageLabel';
+    langButton.addEventListener('click', () => {
+        document.querySelector('.language-switcher')?.scrollIntoView({ block: 'center' });
+        document.querySelector('.lang-btn.active')?.focus({ preventScroll: true });
+    });
+    nav.prepend(langButton);
+
+    document.querySelector('.menu-tools')?.before(nav);
 }
 
 function changeLanguage(lang, buttonElement) {
@@ -343,6 +469,11 @@ function changeLanguage(lang, buttonElement) {
         }
     });
 
+    document.querySelectorAll('[data-translate-placeholder]').forEach(element => {
+        const placeholder = translations[selected]?.[element.dataset.translatePlaceholder];
+        if (placeholder) element.placeholder = placeholder;
+    });
+
     document.querySelectorAll('[data-translate-label]').forEach(element => {
         const label = translations[selected]?.[element.dataset.translateLabel];
         if (label) {
@@ -351,9 +482,13 @@ function changeLanguage(lang, buttonElement) {
         }
     });
 
-    document.querySelectorAll('.item-name, .item-desc').forEach(element => {
+    document.querySelectorAll('.item-name, .item-desc, .opt-name, .opt-desc').forEach(element => {
         translateTextNodes(element, selected);
     });
+
+    const navLang = document.querySelector('.nav-lang');
+    if (navLang) navLang.textContent = selected === 'ar' ? 'ع' : selected.toUpperCase();
+    document.dispatchEvent(new CustomEvent('alysse:language', { detail: selected }));
 
     document.querySelectorAll('.category-links a').forEach(link => {
         const heading = document.querySelector(link.getAttribute('href'))?.querySelector('.category-title');
