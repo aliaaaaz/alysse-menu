@@ -1,0 +1,1241 @@
+[
+  {
+    "categoryId": "breakfast",
+    "category": "Petits Déjeuners",
+    "note": "Toutes nos formules sont servies avec une boisson chaude classique au choix, jus d'orange",
+    "items": [
+      {
+        "nameKey": "catalog.breakfast.name.001",
+        "name": "Le Parisien",
+        "descKey": "catalog.breakfast.description.001",
+        "desc": "Trois mini viennoiseries, pain grillé • Accompagnements (beurre, confiture, miel, huile d'olive) • Macaron",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.breakfast.name.002",
+        "name": "Le Berbère",
+        "descKey": "catalog.breakfast.description.002",
+        "desc": "Mini crêpes marocaine (msemen, hercha, beghrir) • Pain Batbout, Orange à la cannelle • Accompagnements (amlou, miel, huile d'olive extra vierge)",
+        "price": "48 dh"
+      },
+      {
+        "nameKey": "catalog.breakfast.name.003",
+        "name": "Le Jardin d'Alysse",
+        "descKey": "catalog.breakfast.description.003",
+        "desc": "Trois mini viennoiseries, panier à pains • Œufs aux choix (au plats ou brouillé, omelette nature) • Accompagnements (beurre, confiture, olive noire, huile d'olive) • Yaourt aux fruits, macaron",
+        "price": "59 dh"
+      },
+      {
+        "nameKey": "catalog.breakfast.name.004",
+        "name": "El Fassi",
+        "descKey": "catalog.breakfast.description.004",
+        "desc": "Pain Batbout, Huile d'olive, olive noire • Fromage blanc, Oeufs Khlii",
+        "price": "55 dh"
+      },
+      {
+        "nameKey": "catalog.breakfast.name.005",
+        "name": "Healthy",
+        "descKey": "catalog.breakfast.description.005",
+        "desc": "Mini bol énergie (yaourt grec au granula) • Tartine équilibrée (toast, guacamole, œuf au plat) • Toast plaisir sucrée (beurre de cacahuète, miel, banane) • Detox (orange, carotte, gingembre)",
+        "price": "69 dh"
+      },
+      {
+        "nameKey": "catalog.breakfast.name.006",
+        "name": "Sweet Kids",
+        "descKey": "catalog.breakfast.description.006",
+        "desc": "Miney au chocolat, Mickey au fromage • Choco pope's • Banane découpé",
+        "price": "39 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "brunch",
+    "category": "Brunches",
+    "note": "Toutes nos brunchs sont servie avec une boisson chaud classique au choix, jus de fruit. jusqu'à 16h",
+    "items": [
+      {
+        "nameKey": "catalog.brunch.name.001",
+        "name": "Brunch 1",
+        "descKey": "catalog.brunch.description.001",
+        "desc": "Croissant le florentin (œuf brouillé, épinard) • Pain perdu caramel beurre salé • Yaourt au fruit • 3 Mini gâteaux • Potatoes",
+        "price": "120dh"
+      },
+      {
+        "nameKey": "catalog.brunch.name.002",
+        "name": "Brunch 2",
+        "descKey": "catalog.brunch.description.002",
+        "desc": "Trois mini viennoiseries • Gaufre au choix / toast gourmand • Toast plaisir sucrée (Beurre de cacahuète, Banane, chocolat) • Smoothie bowl • Macaron • Potatoes",
+        "price": "139dh"
+      },
+      {
+        "nameKey": "catalog.brunch.name.003",
+        "name": "Brunch 3",
+        "descKey": "catalog.brunch.description.003",
+        "desc": "Œuf Benedict • Croissant trio chocolat • Salade de fruits de saison • Choux • Potatoes",
+        "price": "115dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "eggs",
+    "category": "Oeufs / Omelettes",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.eggs.name.001",
+        "name": "Œufs au plat / brouillé / omelette nature",
+        "descKey": null,
+        "desc": "",
+        "price": "30 dh"
+      },
+      {
+        "nameKey": "catalog.eggs.name.002",
+        "name": "Omelette trois fromage",
+        "descKey": null,
+        "desc": "",
+        "price": "38 dh"
+      },
+      {
+        "nameKey": "catalog.eggs.name.003",
+        "name": "Omelette charcuterie",
+        "descKey": null,
+        "desc": "",
+        "price": "40 dh"
+      },
+      {
+        "nameKey": "catalog.eggs.name.004",
+        "name": "Omelette basquaise",
+        "descKey": null,
+        "desc": "",
+        "price": "38 dh"
+      },
+      {
+        "nameKey": "catalog.eggs.name.005",
+        "name": "Omelette champignons",
+        "descKey": null,
+        "desc": "",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.eggs.name.006",
+        "name": "Omelette épinard",
+        "descKey": null,
+        "desc": "",
+        "price": "35 dh"
+      },
+      {
+        "nameKey": "catalog.eggs.name.007",
+        "name": "Œuf Benedict",
+        "descKey": null,
+        "desc": "",
+        "price": "59 dh"
+      },
+      {
+        "nameKey": "catalog.eggs.name.008",
+        "name": "Œuf au Khlii",
+        "descKey": null,
+        "desc": "",
+        "price": "45 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "savoryWaffleToast",
+    "category": "Gaufre / Toast - Salée",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.savoryWaffleToast.name.001",
+        "name": "Classique",
+        "descKey": "catalog.savoryWaffleToast.description.001",
+        "desc": "Fromage blanc, avocat, œuf, herbes",
+        "price": "35dh"
+      },
+      {
+        "nameKey": "catalog.savoryWaffleToast.name.002",
+        "name": "Classique Fumé",
+        "descKey": "catalog.savoryWaffleToast.description.002",
+        "desc": "Fromage blanc, jambon fumé, œuf, herbes",
+        "price": "39dh"
+      },
+      {
+        "nameKey": "catalog.savoryWaffleToast.name.003",
+        "name": "Gourmand",
+        "descKey": "catalog.savoryWaffleToast.description.003",
+        "desc": "Fromage blanc, jambon fumé, œuf, avocat, herbes",
+        "price": "40dh"
+      },
+      {
+        "nameKey": "catalog.savoryWaffleToast.name.004",
+        "name": "Gourmand fromage",
+        "descKey": "catalog.savoryWaffleToast.description.004",
+        "desc": "Fromage blanc, jambon fumé, œuf, avocat, fromage cheddar, herbes",
+        "price": "41dh"
+      },
+      {
+        "nameKey": "catalog.savoryWaffleToast.name.005",
+        "name": "Healthy",
+        "descKey": "catalog.savoryWaffleToast.description.005",
+        "desc": "Fromage blanc, avocat, tomate, concombre",
+        "price": "36dh"
+      },
+      {
+        "nameKey": "catalog.savoryWaffleToast.name.006",
+        "name": "Sicile",
+        "descKey": "catalog.savoryWaffleToast.description.006",
+        "desc": "Fromage blanc, avocat, tomate, pesto, mozzarella, crème balsamique",
+        "price": "39dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "croissandwiches",
+    "category": "Croissandwiches",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.croissandwiches.name.001",
+        "name": "Le Florentin",
+        "descKey": "catalog.croissandwiches.description.001",
+        "desc": "Oeuf brouillé, épinard",
+        "price": "40dh"
+      },
+      {
+        "nameKey": "catalog.croissandwiches.name.002",
+        "name": "Le Complet",
+        "descKey": "catalog.croissandwiches.description.002",
+        "desc": "Jambon fumé, œuf dur, avocat, fromage cheddar",
+        "price": "48dh"
+      },
+      {
+        "nameKey": "catalog.croissandwiches.name.003",
+        "name": "Le Verde",
+        "descKey": "catalog.croissandwiches.description.003",
+        "desc": "Avocat, pesto, tomate, fromage blanc, mozzarella, crème balsamique",
+        "price": "45dh"
+      },
+      {
+        "nameKey": "catalog.croissandwiches.name.004",
+        "name": "Le Fraîcheur",
+        "descKey": "catalog.croissandwiches.description.004",
+        "desc": "Oeuf dur, avocat, fromage blanc",
+        "price": "46dh"
+      },
+      {
+        "nameKey": "catalog.croissandwiches.name.005",
+        "name": "Le Trio chocolats",
+        "descKey": "catalog.croissandwiches.description.005",
+        "desc": "Noir, blanc, au lait",
+        "price": "35dh"
+      },
+      {
+        "nameKey": "catalog.croissandwiches.name.006",
+        "name": "Flat Croissant aux amandes",
+        "descKey": null,
+        "desc": "",
+        "price": "28dh"
+      },
+      {
+        "nameKey": "catalog.croissandwiches.name.007",
+        "name": "Croissant fruits rouge aux chocolat fondu",
+        "descKey": null,
+        "desc": "",
+        "price": "38dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "patisserie",
+    "category": "Patisserie",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.patisserie.name.001",
+        "name": "Sac D'alysse",
+        "descKey": "catalog.patisserie.description.001",
+        "desc": "Orange, Framboise, chocolat, pistache",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.patisserie.name.002",
+        "name": "Trompe-l'œil Kaâb Ghezal",
+        "descKey": null,
+        "desc": "",
+        "price": "35 dh"
+      },
+      {
+        "nameKey": "catalog.patisserie.name.003",
+        "name": "Trois chocolats",
+        "descKey": null,
+        "desc": "",
+        "price": "32 dh"
+      },
+      {
+        "nameKey": "catalog.patisserie.name.004",
+        "name": "Alonga",
+        "descKey": null,
+        "desc": "",
+        "price": "32 dh"
+      },
+      {
+        "nameKey": "catalog.patisserie.name.005",
+        "name": "Forêt noir",
+        "descKey": null,
+        "desc": "",
+        "price": "30 dh"
+      },
+      {
+        "nameKey": "catalog.patisserie.name.006",
+        "name": "Tiramisu mangue",
+        "descKey": null,
+        "desc": "",
+        "price": "32 dh"
+      },
+      {
+        "nameKey": "catalog.patisserie.name.007",
+        "name": "Snickers",
+        "descKey": null,
+        "desc": "",
+        "price": "32 dh"
+      },
+      {
+        "nameKey": "catalog.patisserie.name.008",
+        "name": "Red Velvet",
+        "descKey": null,
+        "desc": "",
+        "price": "35 dh"
+      },
+      {
+        "nameKey": "catalog.patisserie.name.009",
+        "name": "Saint michel",
+        "descKey": null,
+        "desc": "",
+        "price": "30 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "tarts",
+    "category": "Les tartes",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.tarts.name.001",
+        "name": "Tarte framboises",
+        "descKey": null,
+        "desc": "",
+        "price": "29 dh"
+      },
+      {
+        "nameKey": "catalog.tarts.name.002",
+        "name": "Tarte citron meringuée",
+        "descKey": null,
+        "desc": "",
+        "price": "29 dh"
+      },
+      {
+        "nameKey": "catalog.tarts.name.003",
+        "name": "Tarte au chocolat",
+        "descKey": null,
+        "desc": "",
+        "price": "29 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "macarons",
+    "category": "Macarons",
+    "note": "Découvrez notre sélection de macarons - 8dh / Pièce",
+    "items": [
+      {
+        "nameKey": "catalog.macarons.name.001",
+        "name": "Parfums disponibles",
+        "descKey": "catalog.macarons.description.001",
+        "desc": "Chocolat • Vanille • Citron • Fruit Rouge • Pistache • Mangue • Café",
+        "price": null
+      }
+    ]
+  },
+  {
+    "categoryId": "classicHotDrinks",
+    "category": "Boissons Chaudes Classic",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.classicHotDrinks.name.001",
+        "name": "Espresso",
+        "descKey": null,
+        "desc": "",
+        "price": "27 dh"
+      },
+      {
+        "nameKey": "catalog.classicHotDrinks.name.002",
+        "name": "Double Espresso",
+        "descKey": null,
+        "desc": "",
+        "price": "32 dh"
+      },
+      {
+        "nameKey": "catalog.classicHotDrinks.name.003",
+        "name": "Allongé",
+        "descKey": null,
+        "desc": "",
+        "price": "28 dh"
+      },
+      {
+        "nameKey": "catalog.classicHotDrinks.name.004",
+        "name": "Nespresso illy",
+        "descKey": null,
+        "desc": "",
+        "price": "30 dh"
+      },
+      {
+        "nameKey": "catalog.classicHotDrinks.name.005",
+        "name": "Café Crème",
+        "descKey": null,
+        "desc": "",
+        "price": "29 dh"
+      },
+      {
+        "nameKey": "catalog.classicHotDrinks.name.006",
+        "name": "Cappuccino",
+        "descKey": null,
+        "desc": "",
+        "price": "30 dh"
+      },
+      {
+        "nameKey": "catalog.classicHotDrinks.name.007",
+        "name": "Chocolat Chaud",
+        "descKey": null,
+        "desc": "",
+        "price": "30 dh"
+      },
+      {
+        "nameKey": "catalog.classicHotDrinks.name.008",
+        "name": "Thé à la Menthe",
+        "descKey": null,
+        "desc": "",
+        "price": "22 dh"
+      },
+      {
+        "nameKey": "catalog.classicHotDrinks.name.009",
+        "name": "Lait chaud",
+        "descKey": null,
+        "desc": "",
+        "price": "25 dh"
+      },
+      {
+        "nameKey": "catalog.classicHotDrinks.name.010",
+        "name": "Verveine",
+        "descKey": null,
+        "desc": "",
+        "price": "22 dh"
+      },
+      {
+        "nameKey": "catalog.classicHotDrinks.name.011",
+        "name": "Thé Noir",
+        "descKey": null,
+        "desc": "",
+        "price": "22 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "specialHotDrinks",
+    "category": "Boissons Chaudes Spéciales",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.specialHotDrinks.name.001",
+        "name": "Chocolat à l'ancienne",
+        "descKey": null,
+        "desc": "",
+        "price": "35 dh"
+      },
+      {
+        "nameKey": "catalog.specialHotDrinks.name.002",
+        "name": "Chocolat à l'ancienne Viennois",
+        "descKey": null,
+        "desc": "",
+        "price": "39 dh"
+      },
+      {
+        "nameKey": "catalog.specialHotDrinks.name.003",
+        "name": "Cappuccino",
+        "descKey": "catalog.specialHotDrinks.description.001",
+        "desc": "Vanille, Noisette, Caramel, lotus",
+        "price": "32 dh"
+      },
+      {
+        "nameKey": "catalog.specialHotDrinks.name.004",
+        "name": "Macchiato",
+        "descKey": "catalog.specialHotDrinks.description.002",
+        "desc": "Vanille, Noisette, Caramel, lotus",
+        "price": "32 dh"
+      },
+      {
+        "nameKey": "catalog.specialHotDrinks.name.005",
+        "name": "Matcha Latte",
+        "descKey": null,
+        "desc": "",
+        "price": "37 dh"
+      },
+      {
+        "nameKey": "catalog.specialHotDrinks.name.006",
+        "name": "Chaï Latte",
+        "descKey": null,
+        "desc": "",
+        "price": "41 dh"
+      },
+      {
+        "nameKey": "catalog.specialHotDrinks.name.007",
+        "name": "Latte Signature",
+        "descKey": "catalog.specialHotDrinks.description.003",
+        "desc": "latte aux épices",
+        "price": "40 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "water",
+    "category": "Eau",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.water.name.001",
+        "name": "Sidi Ali 50 cl",
+        "descKey": null,
+        "desc": "",
+        "price": "13 dh"
+      },
+      {
+        "nameKey": "catalog.water.name.002",
+        "name": "Ouelmes 25cl",
+        "descKey": null,
+        "desc": "",
+        "price": "15 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "tchaba",
+    "category": "Sélections De Tchaba",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.tchaba.name.001",
+        "name": "Royal Breakfast",
+        "descKey": "catalog.tchaba.description.001",
+        "desc": "Thé Noir",
+        "price": "29 dh"
+      },
+      {
+        "nameKey": "catalog.tchaba.name.002",
+        "name": "Fruit de la Passion",
+        "descKey": "catalog.tchaba.description.002",
+        "desc": "Thé Vert",
+        "price": "32 dh"
+      },
+      {
+        "nameKey": "catalog.tchaba.name.003",
+        "name": "Samarkand",
+        "descKey": "catalog.tchaba.description.003",
+        "desc": "Infusion",
+        "price": "32 dh"
+      },
+      {
+        "nameKey": "catalog.tchaba.name.004",
+        "name": "Happy Forest",
+        "descKey": "catalog.tchaba.description.004",
+        "desc": "Infusion",
+        "price": "32 dh"
+      },
+      {
+        "nameKey": "catalog.tchaba.name.005",
+        "name": "Milky Oolong",
+        "descKey": "catalog.tchaba.description.005",
+        "desc": "Thé Bleu",
+        "price": "29 dh"
+      },
+      {
+        "nameKey": "catalog.tchaba.name.006",
+        "name": "Sabah Dubai",
+        "descKey": "catalog.tchaba.description.006",
+        "desc": "Thé Blanc",
+        "price": "38 dh"
+      },
+      {
+        "nameKey": "catalog.tchaba.name.007",
+        "name": "Mysterious Medina",
+        "descKey": "catalog.tchaba.description.007",
+        "desc": "Thé Oolong",
+        "price": "29 dh"
+      },
+      {
+        "nameKey": "catalog.tchaba.name.008",
+        "name": "Masala Chaï",
+        "descKey": "catalog.tchaba.description.008",
+        "desc": "Thé Noir",
+        "price": "29 dh"
+      },
+      {
+        "nameKey": "catalog.tchaba.name.009",
+        "name": "Free Mind",
+        "descKey": "catalog.tchaba.description.009",
+        "desc": "Infusion",
+        "price": "29 dh"
+      },
+      {
+        "nameKey": "catalog.tchaba.name.010",
+        "name": "The Signature Red Fusion",
+        "descKey": "catalog.tchaba.description.010",
+        "desc": "Infusion (fleur de pomme)",
+        "price": "42 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "iceTea",
+    "category": "Ice Tea",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.iceTea.name.001",
+        "name": "Pêche",
+        "descKey": null,
+        "desc": "",
+        "price": "26 dh"
+      },
+      {
+        "nameKey": "catalog.iceTea.name.002",
+        "name": "Fruits Rouges",
+        "descKey": null,
+        "desc": "",
+        "price": "26 dh"
+      },
+      {
+        "nameKey": "catalog.iceTea.name.003",
+        "name": "Citron",
+        "descKey": null,
+        "desc": "",
+        "price": "26 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "iceCream",
+    "category": "Ice Cream",
+    "note": "Sélection de glaces à Votre choix - 18 dh / boule",
+    "items": [
+      {
+        "nameKey": "catalog.iceCream.name.001",
+        "name": "Parfums disponibles",
+        "descKey": "catalog.iceCream.description.001",
+        "desc": "Chocolat • Vanille • Fraise • Pistache • Caramel • Fruit du bois",
+        "price": null
+      }
+    ]
+  },
+  {
+    "categoryId": "iceCoffee",
+    "category": "Ice Coffee",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.iceCoffee.name.001",
+        "name": "Iced Coffee",
+        "descKey": "catalog.iceCoffee.description.001",
+        "desc": "Vanille, Caramel, Chocolat, Spanish",
+        "price": "35 dh"
+      },
+      {
+        "nameKey": "catalog.iceCoffee.name.002",
+        "name": "Iced Matcha",
+        "descKey": "catalog.iceCoffee.description.002",
+        "desc": "mangue, Orange, Fruit Rouge",
+        "price": "39 dh"
+      },
+      {
+        "nameKey": "catalog.iceCoffee.name.003",
+        "name": "Iced Latte",
+        "descKey": "catalog.iceCoffee.description.003",
+        "desc": "Vanille, Caramel, Chocolat, Spanish",
+        "price": "39 dh"
+      },
+      {
+        "nameKey": "catalog.iceCoffee.name.004",
+        "name": "Affogato",
+        "descKey": "catalog.iceCoffee.description.004",
+        "desc": "Vanille, Caramel, Chocolat, Lotus",
+        "price": "40 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "wonderland",
+    "category": "Alysse Au Pays Des Merveilles",
+    "note": "Alysse Tree - Formules Pâtisserie",
+    "items": [
+      {
+        "nameKey": "catalog.wonderland.name.001",
+        "name": "Plaisir Marocain",
+        "descKey": "catalog.wonderland.description.001",
+        "desc": "Sélection de pâtisseries marocaines. \"Pâtisserie marocaine du jour\"",
+        "price": null
+      },
+      {
+        "nameKey": "catalog.wonderland.name.002",
+        "name": "Plaisir Sucré",
+        "descKey": "catalog.wonderland.description.002",
+        "desc": "Sélection de pâtisseries françaises : \"macaron, petit gâteau, choux, tartelette\"",
+        "price": null
+      },
+      {
+        "nameKey": "catalog.wonderland.name.003",
+        "name": "Plaisir d'Alysse",
+        "descKey": "catalog.wonderland.description.003",
+        "desc": "Mélange de pâtisseries marocaines & françaises.",
+        "price": null
+      }
+    ]
+  },
+  {
+    "categoryId": "cafeGourmand",
+    "category": "Café Gourmand",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.cafeGourmand.name.001",
+        "name": "Douceur d'Alysse",
+        "descKey": "catalog.cafeGourmand.description.001",
+        "desc": "Une boisson chaud classique au choix • Une pâtisserie a choix",
+        "price": "55 dh"
+      },
+      {
+        "nameKey": "catalog.cafeGourmand.name.002",
+        "name": "Plaisir d'Alysse",
+        "descKey": "catalog.cafeGourmand.description.002",
+        "desc": "Une boisson chaud classique au choix • Un macaron au choix",
+        "price": "35 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "teaTime",
+    "category": "Tea Time",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.teaTime.name.001",
+        "name": "Le Marocain",
+        "descKey": "catalog.teaTime.description.001",
+        "desc": "thé a la menthe, hercha farcie (fromage aux herbes, miel), corne de gazelle, fekkas",
+        "price": "49 dh"
+      },
+      {
+        "nameKey": "catalog.teaTime.name.002",
+        "name": "Le Savoureux",
+        "descKey": "catalog.teaTime.description.002",
+        "desc": "boisson chaude classique au choix, financier, Cookies, choux",
+        "price": "49 dh"
+      },
+      {
+        "nameKey": "catalog.teaTime.name.003",
+        "name": "L'Original",
+        "descKey": "catalog.teaTime.description.003",
+        "desc": "boisson chaud classique au choix, flat croissant aux amandes, macaron",
+        "price": "55 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "chocoTime",
+    "category": "Choco Time",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.chocoTime.name.001",
+        "name": "Chocolat Signature",
+        "descKey": "catalog.chocoTime.description.001",
+        "desc": "Chantilly, 3 éclairs ou 3 cookies",
+        "price": "55 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "tableAlysse",
+    "category": "La table d'Alysse",
+    "note": "Composition",
+    "items": [
+      {
+        "nameKey": null,
+        "name": "",
+        "descKey": "catalog.tableAlysse.description.001",
+        "desc": "• Boisson chaud aux choix • \r\n                    • Croque maison • \r\n                    • 2 mignardise • \r\n                    • un Choux • \r\n                    • un macaron",
+        "price": null
+      }
+    ]
+  },
+  {
+    "categoryId": "sweetBreak",
+    "category": "Pause Sucrée",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.sweetBreak.name.001",
+        "name": "Coque Chocolat",
+        "descKey": "catalog.sweetBreak.description.001",
+        "desc": "tiramisu, chocolat fondu",
+        "price": "65 dh"
+      },
+      {
+        "nameKey": "catalog.sweetBreak.name.002",
+        "name": "Bowl d'Alysse",
+        "descKey": "catalog.sweetBreak.description.002",
+        "desc": "6 mini trompe-l'œil",
+        "price": "65 dh"
+      },
+      {
+        "nameKey": "catalog.sweetBreak.name.003",
+        "name": "London Cake",
+        "descKey": "catalog.sweetBreak.description.003",
+        "desc": "servis avec chocolat noire",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.sweetBreak.name.004",
+        "name": "Choux & Chocolat",
+        "descKey": "catalog.sweetBreak.description.004",
+        "desc": "trois choux, boule de glace, chocolat fondu",
+        "price": "45 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "painPerdu",
+    "category": "Pain Perdu",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.painPerdu.name.001",
+        "name": "Alysse",
+        "descKey": "catalog.painPerdu.description.001",
+        "desc": "sirop d'érable, glace vanille, macaron",
+        "price": "55 dh"
+      },
+      {
+        "nameKey": "catalog.painPerdu.name.002",
+        "name": "Le pain du chapelier",
+        "descKey": "catalog.painPerdu.description.002",
+        "desc": "pomme, cannelle, caramel",
+        "price": "50 dh"
+      },
+      {
+        "nameKey": "catalog.painPerdu.name.003",
+        "name": "Fruits rouge",
+        "descKey": "catalog.painPerdu.description.003",
+        "desc": "boule de glace",
+        "price": "60 dh"
+      },
+      {
+        "nameKey": "catalog.painPerdu.name.004",
+        "name": "Caramel beurre salée",
+        "descKey": "catalog.painPerdu.description.004",
+        "desc": "banane caramélisée, glace vanille",
+        "price": "55 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "saintSebastian",
+    "category": "Saint Sebastian",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.saintSebastian.name.001",
+        "name": "Classique",
+        "descKey": null,
+        "desc": "",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.saintSebastian.name.002",
+        "name": "Cœur fondant",
+        "descKey": "catalog.saintSebastian.description.001",
+        "desc": "fruits rouge",
+        "price": "60 dh"
+      },
+      {
+        "nameKey": "catalog.saintSebastian.name.003",
+        "name": "Basque brûlé maison",
+        "descKey": null,
+        "desc": "",
+        "price": "50 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "waffles",
+    "category": "Nos Gaufres",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.waffles.name.001",
+        "name": "Berry d'Alysse",
+        "descKey": "catalog.waffles.description.001",
+        "desc": "fruits rouges, boule de glace",
+        "price": "55 dh"
+      },
+      {
+        "nameKey": "catalog.waffles.name.002",
+        "name": "Gaufre liégeoise cocktail",
+        "descKey": "catalog.waffles.description.002",
+        "desc": "triple chocolat / miel amande / swetties, lotus, crème chantilly",
+        "price": "35 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "pancakes",
+    "category": "Nos Pancakes",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.pancakes.name.001",
+        "name": "Chocobanana",
+        "descKey": "catalog.pancakes.description.001",
+        "desc": "banane, chocolat fondu",
+        "price": "59 dh"
+      },
+      {
+        "nameKey": "catalog.pancakes.name.002",
+        "name": "Humer",
+        "descKey": "catalog.pancakes.description.002",
+        "desc": "Sirop d'érable, gran-muesli",
+        "price": "65 dh"
+      },
+      {
+        "nameKey": "catalog.pancakes.name.003",
+        "name": "Fruit rouges",
+        "descKey": null,
+        "desc": "",
+        "price": "59 dh"
+      },
+      {
+        "nameKey": "catalog.pancakes.name.004",
+        "name": "Pull me",
+        "descKey": "catalog.pancakes.description.003",
+        "desc": "kunafa pistache, chocolat au choix",
+        "price": "59 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "crepes",
+    "category": "Nos Crêpes",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.crepes.name.001",
+        "name": "Spaghetti plaisir sucrée",
+        "descKey": "catalog.crepes.description.001",
+        "desc": "lotus, Boule de glace",
+        "price": "35 dh"
+      },
+      {
+        "nameKey": "catalog.crepes.name.002",
+        "name": "Crêpe tradition au chocolat fondu",
+        "descKey": null,
+        "desc": "",
+        "price": "32 dh"
+      },
+      {
+        "nameKey": "catalog.crepes.name.003",
+        "name": "Crêpe trois chocolats",
+        "descKey": null,
+        "desc": "",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.crepes.name.004",
+        "name": "Crêpe snickers",
+        "descKey": null,
+        "desc": "",
+        "price": "48 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "cocktails",
+    "category": "Cocktail",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.cocktails.name.001",
+        "name": "Exotique",
+        "descKey": "catalog.cocktails.description.001",
+        "desc": "Ananas, Mangue, kiwi",
+        "price": "39 dh"
+      },
+      {
+        "nameKey": "catalog.cocktails.name.002",
+        "name": "Pina Colada",
+        "descKey": "catalog.cocktails.description.002",
+        "desc": "Ananas, lait de Coco",
+        "price": "41 dh"
+      },
+      {
+        "nameKey": "catalog.cocktails.name.003",
+        "name": "Strawberry Colada",
+        "descKey": "catalog.cocktails.description.003",
+        "desc": "Ananas, lait de Coco, Strawberry",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.cocktails.name.004",
+        "name": "Bora Bora",
+        "descKey": "catalog.cocktails.description.004",
+        "desc": "ananas, fruit de passion, citron, grenadine",
+        "price": "36 dh"
+      },
+      {
+        "nameKey": "catalog.cocktails.name.005",
+        "name": "Rose Rouge",
+        "descKey": "catalog.cocktails.description.005",
+        "desc": "Framboise, Myrtille, Fraise, Ananas",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.cocktails.name.006",
+        "name": "Mojito Classique",
+        "descKey": "catalog.cocktails.description.006",
+        "desc": "Citron, Menthe, Canne",
+        "price": "32 dh"
+      },
+      {
+        "nameKey": "catalog.cocktails.name.007",
+        "name": "Mojito Fruit rouge",
+        "descKey": "catalog.cocktails.description.007",
+        "desc": "Fraise, myrtille, framboise",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.cocktails.name.008",
+        "name": "Mojito Bleu Lagoon",
+        "descKey": null,
+        "desc": "",
+        "price": "45 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "juices",
+    "category": "Jus",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.juices.name.001",
+        "name": "Orange",
+        "descKey": null,
+        "desc": "",
+        "price": "27 dh"
+      },
+      {
+        "nameKey": "catalog.juices.name.002",
+        "name": "Citron",
+        "descKey": null,
+        "desc": "",
+        "price": "27 dh"
+      },
+      {
+        "nameKey": "catalog.juices.name.003",
+        "name": "Banane",
+        "descKey": null,
+        "desc": "",
+        "price": "28 dh"
+      },
+      {
+        "nameKey": "catalog.juices.name.004",
+        "name": "Avocat",
+        "descKey": null,
+        "desc": "",
+        "price": "35 dh"
+      },
+      {
+        "nameKey": "catalog.juices.name.005",
+        "name": "Avocat royal",
+        "descKey": null,
+        "desc": "",
+        "price": "42 dh"
+      },
+      {
+        "nameKey": "catalog.juices.name.006",
+        "name": "Mangue",
+        "descKey": null,
+        "desc": "",
+        "price": "36 dh"
+      },
+      {
+        "nameKey": "catalog.juices.name.007",
+        "name": "Carotte",
+        "descKey": null,
+        "desc": "",
+        "price": "29 dh"
+      },
+      {
+        "nameKey": "catalog.juices.name.008",
+        "name": "Ananas",
+        "descKey": null,
+        "desc": "",
+        "price": "36 dh"
+      },
+      {
+        "nameKey": "catalog.juices.name.009",
+        "name": "Fraise",
+        "descKey": null,
+        "desc": "",
+        "price": "34 dh"
+      },
+      {
+        "nameKey": "catalog.juices.name.010",
+        "name": "Fruit Rouge",
+        "descKey": null,
+        "desc": "",
+        "price": "38 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "frappuccino",
+    "category": "Frappuccino",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.frappuccino.name.001",
+        "name": "Oreo",
+        "descKey": null,
+        "desc": "",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.frappuccino.name.002",
+        "name": "Cookies",
+        "descKey": null,
+        "desc": "",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.frappuccino.name.003",
+        "name": "Java chip",
+        "descKey": null,
+        "desc": "",
+        "price": "45 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "smoothies",
+    "category": "Smoothies",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.smoothies.name.001",
+        "name": "Pêche Melba",
+        "descKey": "catalog.smoothies.description.001",
+        "desc": "Pêche, Passion, Banane, Noix de coco",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.smoothies.name.002",
+        "name": "Energy Boost",
+        "descKey": "catalog.smoothies.description.002",
+        "desc": "avocat, banane, kiwi, miel",
+        "price": "46 dh"
+      },
+      {
+        "nameKey": "catalog.smoothies.name.003",
+        "name": "Blueberry Banana",
+        "descKey": "catalog.smoothies.description.003",
+        "desc": "Myrtille, Banane, Coco",
+        "price": "42 dh"
+      },
+      {
+        "nameKey": "catalog.smoothies.name.004",
+        "name": "Sun & Beach",
+        "descKey": "catalog.smoothies.description.004",
+        "desc": "Mangue, Menthe, Passion, Litchi",
+        "price": "46 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "detox",
+    "category": "Detox",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.detox.name.001",
+        "name": "Green",
+        "descKey": "catalog.detox.description.001",
+        "desc": "citron, pomme, concombre, gingembre",
+        "price": "40 dh"
+      },
+      {
+        "nameKey": "catalog.detox.name.002",
+        "name": "Beetroot",
+        "descKey": "catalog.detox.description.002",
+        "desc": "bettrave, pomme, carotte, gingembre",
+        "price": "42 dh"
+      },
+      {
+        "nameKey": "catalog.detox.name.003",
+        "name": "Bien-être",
+        "descKey": "catalog.detox.description.003",
+        "desc": "ananas, gingembre, menthe, citron",
+        "price": "42 dh"
+      }
+    ]
+  },
+  {
+    "categoryId": "milkshakes",
+    "category": "Milkshakes Orangeshakes",
+    "note": null,
+    "items": [
+      {
+        "nameKey": "catalog.milkshakes.name.001",
+        "name": "Mangue",
+        "descKey": null,
+        "desc": "",
+        "price": "42 dh"
+      },
+      {
+        "nameKey": "catalog.milkshakes.name.002",
+        "name": "Chocolat",
+        "descKey": null,
+        "desc": "",
+        "price": "42 dh"
+      },
+      {
+        "nameKey": "catalog.milkshakes.name.003",
+        "name": "Vanille",
+        "descKey": null,
+        "desc": "",
+        "price": "42 dh"
+      },
+      {
+        "nameKey": "catalog.milkshakes.name.004",
+        "name": "Caramel",
+        "descKey": null,
+        "desc": "",
+        "price": "45 dh"
+      },
+      {
+        "nameKey": "catalog.milkshakes.name.005",
+        "name": "Fraise",
+        "descKey": null,
+        "desc": "",
+        "price": "45 dh"
+      }
+    ]
+  }
+]
